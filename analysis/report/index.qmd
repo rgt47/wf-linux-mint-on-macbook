@@ -286,9 +286,6 @@ created during installation. The base system is ready.
 to configure on a fresh Linux
 installation](media/images/ambiance2.jpg){.img-fluid height=3.5in}
 
-*Building the software stack: from bare metal to a
-configured development environment.*
-
 # Configuring the Desktop
 
 ## Keyboard and Trackpad
@@ -586,9 +583,6 @@ GitHub and redeploy with `gh repo clone` and `install.sh`.
 ![A well-organized workspace makes the difference between
 a system you use and a system you
 abandon](media/images/ambiance3.jpg){.img-fluid height=3.5in}
-
-*From installation to a configured, productive
-environment.*
 
 # What Did We Learn?
 
